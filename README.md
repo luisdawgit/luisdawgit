@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy luis, Desarrollador Web ⚡
+# ¡Hola! Soy Luis, Desarrollador Web ⚡
 
 Graduado en DAW (Desarrollo de Aplicaciones Web) enfocado en crear soluciones eficientes, limpias y escalables. Actualmente busco mi primera oportunidad profesional como Desarrollador Junior / Informático, con sólida base tanto en desarrollo nativo como en frameworks de la industria.
 
